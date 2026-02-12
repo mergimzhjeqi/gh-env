@@ -5,12 +5,12 @@ on:
       - main
       - dev
 env:
-  MONGO_DB_NAME: gha-demo
+  MONGODB_DB_NAME: gha-demo
 
 jobs:
   test:
     env:
-      MONGO_CLUSTER_ADDRESS: cluster0.e0yxoet.mongodb.net
+      MONGODB_CLUSTER_ADDRESS: cluster0.e0yxoet.mongodb.net
       MONGODB_USERNAME: pixelpairdev
       MONGODB_PASSWORD: Allergenic.1234
       PORT: 8080
